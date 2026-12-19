@@ -21,8 +21,14 @@ void Technician::assignTicket(Ticket* t)
 void Technician::releaseTicket()
 {
     if (currentTicket != nullptr)
+        releaseTicket(currentTicket->getFT());
+}
+
+void Technician::releaseTicket(int until)
+{
+    if (currentTicket != nullptr)
     {
-        busyTime = busyTime + (currentTicket->getFT() - currentTicket->getST());
+        busyTime = busyTime + (until - currentTicket->getST());
         currentTicket = nullptr;
     }
 }
