@@ -12,6 +12,8 @@ Ticket::Ticket(int r, int q, int l, string t, int p, int prio)
     at = -1;
     st = -1;
     ft = -1;
+    tid = -1;
+    status = TicketStatus::Waiting;
 }
 
 int Ticket::getWaitingTime() const
@@ -22,4 +24,16 @@ int Ticket::getWaitingTime() const
 int Ticket::getResolutionTime() const
 {
     return ft - qt;
+}
+
+ostream& operator<<(ostream& out, const Ticket& t)
+{
+    out << t.getRID();
+    return out;
+}
+
+ostream& operator<<(ostream& out, const Ticket* t)
+{
+    out << t->getRID();
+    return out;
 }
