@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IT Support Simulation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>University IT Support Simulation</h1>
+
+<div id="formArea">
+
+  <h2>1. Locations</h2>
+  <p class="help">Each location gets a number. The first code is location 1, the second is location 2, and so on. Example: CSAI, LAB1, ADMIN.</p>
+  <label>Number of locations: <input type="number" id="locCount" min="0" value="3"></label>
+  <div id="locationCodes"></div>
+
+  <h2>2. Problem types</h2>
+  <p class="help">Problem 1 is the first line, problem 2 is the second, and so on. Category (B or H) is just a label. Duration is how many minutes this problem takes to solve.</p>
+  <label>Number of problem types: <input type="number" id="configCount" min="0" value="3"></label>
+  <div id="problemTypes"></div>
+
+  <h2>3. Technicians</h2>
+  <p class="help">Specialists (ST) take SR and UR requests. Generals (GT) take NR and UR requests. Specialists get the first technician IDs (1, 2, ...), generals get the next ones.</p>
+  <label>Number of specialists (ST): <input type="number" id="stCount" min="0" value="1"></label>
+  <label>Number of generals (GT): <input type="number" id="gtCount" min="0" value="2"></label>
+
+  <h2>4. Requests</h2>
+  <p class="help">One line for each request. Request type: NR goes only to a general technician (GT), SR only to a specialist (ST), UR can go to either. Arrival minute is when the request comes in. Request ID is its number. Priority is only for UR requests — a higher priority is served first. Add the lines in order of arrival time.</p>
+  <div id="requestList"></div>
+  <button type="button" id="addRequest">+ Add request</button>
+
+  <h2>5. Cancellations</h2>
+  <p class="help">Minute is when the cancellation happens. Request ID is the request to cancel. Only NR requests can be cancelled — all other cancellations are ignored. If there are no cancellations, remove all the lines.</p>
+  <div id="cancelList"></div>
+  <button type="button" id="addCancel">+ Add cancellation</button>
+
+</div>
+
+<label for="mode">Mode:</label>
+<select id="mode">
+  <option value="silent">Silent</option>
+  <option value="interactive">Interactive</option>
+</select>
+
+<button id="runBtn">Run</button>
+<button id="nextBtn">Next Minute</button>
+<button id="downloadBtn" disabled>Download output.txt</button>
+
+<h2>Simulation</h2>
+<pre id="log">Press Run to start.</pre>
+
+<h2>Output</h2>
+<pre id="output">Nothing yet.</pre>
+
+<details>
+  <summary>Input file created from the form</summary>
+  <pre id="generated"></pre>
+</details>
+
+<script src="app.js"></script>
+</body>
+</html>
