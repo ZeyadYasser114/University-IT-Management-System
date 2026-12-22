@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 0 15px;
+  color: #222;
+  background: #fff;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+h2 {
+  font-size: 18px;
+  margin-top: 25px;
+}
+
+.help {
+  color: #555;
+  font-size: 14px;
+  margin-top: 2px;
+}
+
+details {
+  margin-top: 20px;
+}
+
+input[type="number"] {
+  width: 55px;
+}
+
+button, select, input {
+  font-size: 14px;
+  padding: 4px 8px;
+  margin-right: 5px;
+}
+
+#locationCodes div, #problemTypes div {
+  margin: 6px 0 6px 15px;
+}
+
+.req-row, .can-row {
+  border: 1px solid #bbb;
+  padding: 8px;
+  margin: 8px 0;
+  background: #fafafa;
+}
+
+.req-row label, .can-row label {
+  display: inline-block;
+  margin: 3px 12px 3px 0;
+  font-size: 14px;
+}
+
+pre {
+  border: 1px solid #999;
+  padding: 10px;
+  background: #f7f7f7;
+  font-size: 14px;
+  overflow-x: auto;
+  min-height: 40px;
+}

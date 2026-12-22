@@ -149,4 +149,4 @@ inline bool completedOrder(Ticket* const& a, Ticket* const& b)
     if (a->getFT() != b->getFT())
         return a->getFT() < b->getFT();
     return a->getRID() < b->getRID();
-}
+} 

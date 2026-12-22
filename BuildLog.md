@@ -41,10 +41,4 @@
 **How to build the queues**
 - `LinkedPriorityQueue<Ticket*> waitingUR(urOrder);`
 - `LinkedPriorityQueue<Ticket*> completed(completedOrder);`
-- `LinkedPriorityQueue<Technician*> freeST(freeTechOrder);` and the same for `freeGT`.
-
-**Open items**
-- Youssef Haitham: add `operator<<` for `Ticket` and `Technician`.
-- Omar: `NRQueue.h` calls `getID()`, which `Ticket` does not have (`getRID()`), and lacks `#pragma once`.
-- Whoever builds the queues: pass the comparators above to the constructors. Waiting_UR, Free_ST, Free_GT and Completed_Tickets are not created anywhere in the repo yet.
-- Confirm with the instructor whether STL is banned. The project docx and the Phase 1.2 PDF do not say so, and the Phase 1.1 report in the repo is empty.
+- `LinkedPriorityQueue<Technician*> freeST(freeTechOrder);` and the same for `freeGT`..
